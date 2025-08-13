@@ -1,0 +1,5 @@
+2025-08-07 10:30:49,385 - INFO - Crypto Trading Bot initialized
+2025-08-07 10:30:49,385 - INFO - Starting trading bot cycle
+2025-08-07 10:30:49,385 - INFO - Fetching 15m price data for BTC-USD
+2025-08-07 10:30:49,978 - ERROR - Error fetching price data: Can only use .str accessor with Index, not MultiIndex
+2025-08-07 10:30:49,978 - ERROR - Error in trading bot execution: Can only use .str accessor with Index, not MultiIndex
